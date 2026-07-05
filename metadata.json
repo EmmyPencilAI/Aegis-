@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Aegis",
+  "description": "An institutional-grade, AI-assisted quantitative trading platform featuring backtesting, paper trading, and real-time execution analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
